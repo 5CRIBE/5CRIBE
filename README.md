@@ -29,6 +29,6 @@ $${\color{#cccccc}{\textsf read　our　fluffle　for　more　information!}}$$
 
 <p align="center"
   
-[fluffle](https://fluffle.cc/cctv) ㅤ ㅤ★ ㅤ ㅤ[atabook](https://vhs.atabook.org) ㅤ ㅤ★ ㅤ ㅤ[current fronter](https://pluralkit.xyz/f/wokmy)
+[fluffle](https://fluffle.cc/vhs) ㅤ ㅤ★ ㅤ ㅤ[atabook](https://vhs.atabook.org) ㅤ ㅤ★ ㅤ ㅤ[current fronter](https://pluralkit.xyz/f/wokmy)
 
 </p>
